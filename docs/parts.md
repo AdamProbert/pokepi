@@ -21,7 +21,7 @@ The stack (Display HAT, Pi and UPS HAT with its battery) is 33 mm deep and 66 mm
 
 ## Enclosure
 
-The case is the Strata 2 design, printed in PLA on a Bambu P1S (FDM).
+The case is my own design, printed in PLA on a Bambu P1S (FDM).
 
 Printed parts: front shell, rear shell, screen bezel, pad bracket, D-pad, A/B/X/Y keys, plus and minus keys, 4 HAT keys and 5 speaker slash inserts.
 

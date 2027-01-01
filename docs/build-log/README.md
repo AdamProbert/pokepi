@@ -36,7 +36,7 @@ First sound. Pokémon running in RetroArch with the music coming out of the spea
 
 [Video: first sound from the speaker (2026-11-24-first-sound.mp4)](photos/2026-11-24-first-sound.mp4)
 
-First test print of the Strata 2 case, with fit notes written on in pen.
+First test print of the case, with fit notes written on in pen.
 
 ![Test print, front](photos/2026-11-24-test-print-front.jpg)
 
@@ -72,9 +72,9 @@ The current build opened up. The front shell has the pad held in by its bracket,
 
 ![Current build opened up](photos/2026-11-27-build-opened.jpg)
 
-The case design is Strata, a chamfered slab with 5 speaker slashes printed as separate inserts.
+The case design is a chamfered slab with 5 speaker slashes printed as separate inserts.
 
-![Strata concept](../images/strata-concept.png)
+![Case concept](../images/case-concept.png)
 
 The D-pad has been the hardest part. The one-piece rocker never pressed its switches, so these were the 5 options after it. I went with the pinwheel wedges, without the centre hub.
 
